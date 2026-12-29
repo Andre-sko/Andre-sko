@@ -5,7 +5,7 @@ Trabalho como motorista de entregas em Valais, na Suíça, e tenho formação em
 
 Tenho bases de programação e desenvolvo com a ajuda de IA. Desde 2009, também reparo PCs, configuro redes e recupero dados para família e amigos.
 
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/O_TEU_USER.png)](https://tryhackme.com/p/andresko)
+[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/andresko.png)](https://tryhackme.com/p/andresko)
 
 ## Projetos
 
