@@ -1,6 +1,29 @@
-# Olá, sou o André 👋
 
-IT Operator, Hardware and basic sofware developement, also do data recovery.
+André Soares
+
+Técnico de informática em Valais, Suíça. Trabalho em entregas e crio ferramentas para resolver problemas que encontro no dia a dia.
+
+Tenho o Curso Tecnológico de Informática (2006–2009) e experiência em reparação de PCs, redes e recuperação de dados. Programo com a ajuda de IA.
+
+Projetos
+
+RawDrop: otimiza rotas de entrega, com painel para o escritório e aplicação para o motorista. Em desenvolvimento.
+
+Geotuga: moradas de Portugal com a localização exata da porta. Tem mapa, API e aplicação Android.
+
+Balusco: mostra o que aconteceu em cada dia do ano, com edições para vários países.
+
+WhatsApp para PDF: transforma uma conversa do WhatsApp num PDF, sem enviar dados para fora do navegador. Feito em JavaScript.
+
+Tecnologias
+
+Python, JavaScript, Node.js, C, Bash, Linux, Windows Server, Git
+
+Contacto
+
+Aberto a oportunidades em suporte técnico e administração de sistemas.
+
+LinkedIn · Email
 
 ## Stack
 
@@ -10,23 +33,3 @@ IT Operator, Hardware and basic sofware developement, also do data recovery.
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-## Sobre mim
-
-- 🎓 CFC em Informática (2006–2009)
-- 💻 Alumni da Piscine 42 Lausanne (setembro 2022)
-- 🔐 Formação contínua em cibersegurança: Cyber Security 101 (TryHackMe), Technical Support Fundamentals (Google), Help Desk Professional (Udemy), Administração de Sistemas (Microsoft/LinkedIn)
-- 🛠️ A construir um projeto de otimização de rotas em Node.js/Express (Google Maps Distance Matrix API)
-- 🚁 Attestation de piloto de drone à distância A1/A2 (Federal Office of Civil Aviation, Suíça)
-- 🔎 Atualmente em processo de candidatura para posições em suporte técnico, infraestrutura e sistemas ERP
-- 📍 Valais, Suíça
-
-## Projetos em destaque
-
-**Route Optimizer** — Ferramenta de otimização de rotas de entrega, com backend em Node.js/Express e integração com a Google Maps Distance Matrix API. Implementa heurística nearest-neighbor com melhoria 2-opt, gerando rotas otimizadas e URLs de navegação prontas a usar.
-
-## Contacto
-
-Aberto a novas oportunidades em TI — suporte técnico, infraestrutura e administração de sistemas.
-
-📫 [LinkedIn](https://www.linkedin.com/in/andremmsoares/) · [Email](mailto:Sandre_soares88@hotmail.com)
