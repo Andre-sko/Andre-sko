@@ -1,29 +1,29 @@
 
-André Soares
+# André Soares
 
 Técnico de informática em Valais, Suíça. Trabalho em entregas e crio ferramentas para resolver problemas que encontro no dia a dia.
 
 Tenho o Curso Tecnológico de Informática (2006–2009) e experiência em reparação de PCs, redes e recuperação de dados. Programo com a ajuda de IA.
 
-Projetos
+## Projetos
 
-RawDrop: otimiza rotas de entrega, com painel para o escritório e aplicação para o motorista. Em desenvolvimento.
+**[RawDrop](https://rawdrop-optimizer.andresoares.dev)**: otimiza rotas de entrega, com painel para o escritório e aplicação para o motorista. Em desenvolvimento.
 
-Geotuga: moradas de Portugal com a localização exata da porta. Tem mapa, API e aplicação Android.
+**[Geotuga](https://geotuga.pt)**: moradas de Portugal com a localização exata da porta. Tem mapa, API e aplicação Android.
 
-Balusco: mostra o que aconteceu em cada dia do ano, com edições para vários países.
+**[Balusco](https://balusco.com)**: mostra o que aconteceu em cada dia do ano, com edições para vários países.
 
-WhatsApp para PDF: transforma uma conversa do WhatsApp num PDF, sem enviar dados para fora do navegador. Feito em JavaScript.
+**[WhatsApp para PDF](https://github.com/Andre-sko/Chat2PDF)**: transforma uma conversa do WhatsApp num PDF, sem enviar dados para fora do navegador. Feito em JavaScript.
 
-Tecnologias
+## Tecnologias
 
 Python, JavaScript, Node.js, C, Bash, Linux, Windows Server, Git
 
-Contacto
+## Contacto
 
 Aberto a oportunidades em suporte técnico e administração de sistemas.
 
-LinkedIn · Email
+[LinkedIn](https://www.linkedin.com/in/andremmsoares/) · [Email](mailto:andre_soares88@hotmail.com)
 
 ## Stack
 
